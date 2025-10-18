@@ -24,7 +24,13 @@ pip install -r requirements.txt
 ```
 
 ### 配置环境变量（.env）
-在项目根目录创建 `.env` 文件（已在 `.gitignore` 中忽略）：
+在项目根目录创建 `.env` 文件（已在 `.gitignore` 中忽略）。你也可以先从示例复制：
+```bash
+cp .env.example .env
+# Windows PowerShell
+copy .env.example .env
+```
+然后按需填写以下变量：
 ```env
 # 必填：钉钉自定义机器人 access_token
 DINGTALK_WEBHOOK_TOKEN=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
@@ -83,5 +89,10 @@ crontab -e
 
 ### 参考
 - 钉钉自定义机器人发送群消息文档：[`https://open.dingtalk.com/document/orgapp/custom-robots-send-group-messages`](https://open.dingtalk.com/document/orgapp/custom-robots-send-group-messages)
+
+
+### 许可证
+本项目采用 MIT License，版权归属 © 2025 maxoyed。
+详情参见 [LICENSE](./LICENSE)。
 
 
